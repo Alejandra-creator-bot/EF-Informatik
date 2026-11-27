@@ -22,18 +22,18 @@ def whole_board():
     print("-"*31)
     print(f"¦{board[4][0]:^5}¦{board[4][1]:^5}¦{board[4][2]:^5}¦{board[4][3]:^5}¦{board[4][4]:^5}¦")
     print("-"*31)
-          
+
+def user_input():
+        y_axis= int(input("Gib eine Zahl von 0-4 ein: "))    
+        x_axis= int(input("Gibt eine Zahl von 0-4 ein: "))
+        
+
+        board[y_axis][x_axis]= " "
+
+user_input()
 whole_board()
-
-
-while True:
-    y_achse= int(input("Gib eine Zahl von 0-4 ein: "))
-    if y_achse == 5:
-            break
-    x_achse= int(input("Gibt eine Zahl von 0-4 ein: "))
     
+         
 
-    board[y_achse][x_achse]= " "
 
-    whole_board()
     
