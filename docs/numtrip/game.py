@@ -30,8 +30,17 @@ def user_input():
 
         board[y_axis][x_axis]= " "
 
-user_input()
-whole_board()
+def play():
+     while True:
+          player= input("Möchtest du spielen?")
+          if player == "nein":
+               break
+          else:
+               user_input()
+               whole_board()
+play()
+
+      
     
          
 
