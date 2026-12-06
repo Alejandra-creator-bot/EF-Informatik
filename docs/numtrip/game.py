@@ -33,11 +33,13 @@ def user_input():
 def play():
      while True:
           player= input("Möchtest du spielen?")
-          if player == "nein":
+          if player== "nein":
                break
-          else:
+          elif player== "ja":
                user_input()
                whole_board()
+          else:  
+               print("Bitte 'ja' oder 'nein' eingeben.")
 play()
 
       
