@@ -25,7 +25,7 @@ def rechnung_abfragen():
 
         except:
           print("Bitte gib eine gültige Rechnung ein.") 
-          richtig= False
+          
         
     return berechnen(zahl1, operation, zahl2)
 
